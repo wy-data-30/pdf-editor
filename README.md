@@ -1,5 +1,7 @@
 # PDF Studio · 纯前端 PDF 查看、轻量编辑与格式转换工具
 
+> **在线体验**：https://wy-data-30.github.io/pdf-editor/
+
 纯浏览器本地运行的 PDF 工具箱，无需后端服务，所有文件仅在本地内存中解析与导出，支持直接托管至 GitHub Pages。
 
 ## 核心功能
